@@ -212,11 +212,9 @@ This synthesis reflects a vision of modular, multi-fuel, thermochemically integr
         <img src="/assets/images/Copilot_20261020_153350.png" alt="Image 36">
         <p>Source: User Generated WITH ML </p>
     </div>
-</div>
      <div class="gallery-item">
         <img src="/assets/images/Designer.png" alt="Image 37">
         <p>Source: User Generated WITH ML </p>
-    </div>
     </div>
      <div class="gallery-item">
         <img src="/assets/images/Designer (4).png" alt="Image 38 ">
