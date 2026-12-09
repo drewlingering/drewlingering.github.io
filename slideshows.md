@@ -13,7 +13,7 @@ title: "Image Gallery"
 
 <div class="gallery-item">
     <img src="/assets/images/i_d_like_a_picture_board_wit.png"
-         alt="Gallery Cover 1"
+         alt="Gallery Cover"
          onclick="openSlideshow('pictureBoard')">
 </div>
 
