@@ -1,24 +1,26 @@
+const imageBaseUrl = new URL("../images/", document.currentScript.src);
+
 const galleries = {
     designer: [
-        "/assets/images/Designer (1).png",
-        "/assets/images/Designer (2).png",
-        "/assets/images/Designer (3).png",
-        "/assets/images/Designer (4).png",
-        "/assets/images/Designer (5).png",
-        "/assets/images/Designer (6).png",
-        "/assets/images/Designer (7).png",
-        "/assets/images/Designer (8).png",
-        "/assets/images/Designer (9).png",
-        "/assets/images/Designer (10).png"
+        "Designer (1).png",
+        "Designer (2).png",
+        "Designer (3).png",
+        "Designer (4).png",
+        "Designer (5).png",
+        "Designer (6).png",
+        "Designer (7).png",
+        "Designer (8).png",
+        "Designer (9).png",
+        "Designer (10).png"
     ],
     pictureBoard: [
-        "/assets/images/i_d_like_a_picture_board_wit.png",
-        "/assets/images/i_d_like_a_picture_board_wit_1.png",
-        "/assets/images/i_d_like_a_picture_board_wit_2.png",
-        "/assets/images/i_d_like_a_picture_board_wit_3.png",
-        "/assets/images/i_d_like_a_picture_board_wit_4.png",
-        "/assets/images/i_d_like_a_picture_board_wit_5.png",
-        "/assets/images/i_d_like_a_picture_board_wit_6.png"
+        "i_d_like_a_picture_board_wit.png",
+        "i_d_like_a_picture_board_wit_1.png",
+        "i_d_like_a_picture_board_wit_2.png",
+        "i_d_like_a_picture_board_wit_3.png",
+        "i_d_like_a_picture_board_wit_4.png",
+        "i_d_like_a_picture_board_wit_5.png",
+        "i_d_like_a_picture_board_wit_6.png"
     ]
 };
 
@@ -28,7 +30,7 @@ let currentSlide = 0;
 function openSlideshow(galleryName) {
     currentImages = galleries[galleryName];
 
-    if (!currentImages) {
+    if (!currentImages || currentImages.length === 0) {
         return;
     }
 
@@ -42,10 +44,14 @@ function closeSlideshow() {
 }
 
 function changeSlide(direction) {
+    if (currentImages.length === 0) {
+        return;
+    }
+
     currentSlide = (currentSlide + direction + currentImages.length) % currentImages.length;
     showSlide();
 }
 
 function showSlide() {
-    document.getElementById("slideImage").src = currentImages[currentSlide];
+    document.getElementById("slideImage").src = new URL(currentImages[currentSlide], imageBaseUrl).href;
 }
