@@ -224,5 +224,9 @@ This synthesis reflects a vision of modular, multi-fuel, thermochemically integr
         <img src="/assets/images/saturn_butonearth.png" alt="Image 39 ">
         <p>Source: see also: slideshow webpart; User Generated WITH ML </p>
     </div>
+       <div class="gallery-item">
+        <img src="/assets/images/geo_atomic_mhd_laserpb.png" alt="Image 40 ">
+        <p>Source: see also: slideshow webpart; User Generated WITH ML </p>
+    </div>
     <!-- Add more images as needed -->
 </div>
