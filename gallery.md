@@ -233,7 +233,7 @@ This synthesis reflects a vision of modular, multi-fuel, thermochemically integr
         <p>Source User Generated WITH ML </p>
     </div>
        <div class="gallery-item">
-        <img src="/assets/images/OIG.webp" alt="Image 42 ">
+        <img src="/assets/images/OIG1.webp" alt="Image 42 ">
         <p>Source User Generated WITH ML </p>
     </div>
     <!-- Add more images as needed -->
