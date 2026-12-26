@@ -228,5 +228,13 @@ This synthesis reflects a vision of modular, multi-fuel, thermochemically integr
         <img src="/assets/images/geo_atomic_mhd_laserpb.png" alt="Image 40 ">
         <p>Source: see also: slideshow webpart; User Generated WITH ML </p>
     </div>
+       <div class="gallery-item">
+        <img src="/assets/images/a8738f93-8844-4176-b0e5-90b86f1fbd9d.jpg" alt="Image 41 ">
+        <p>Source User Generated WITH ML </p>
+    </div>
+       <div class="gallery-item">
+        <img src="/assets/images/OIG.webp" alt="Image 42 ">
+        <p>Source User Generated WITH ML </p>
+    </div>
     <!-- Add more images as needed -->
 </div>
