@@ -20,7 +20,7 @@ title: "Image Gallery"
 <div class="gallery-item">
     <img src="./assets/images/induct+cassette/describing_a_road_transport.png"
          alt="Gallery Cover"
-         onclick="openSlideshow('pictureBoard')">
+         onclick="openSlideshow('inductCassette')">
 </div>
 
 <div id="slideshowModal" style="display:none;">
