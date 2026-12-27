@@ -21,6 +21,20 @@ const galleries = {
         "i_d_like_a_picture_board_wit_4.png",
         "i_d_like_a_picture_board_wit_5.png",
         "i_d_like_a_picture_board_wit_6.png"
+        ],
+    inductCassette: [
+        "/induct+cassette/describing_a_road_transport.png",
+        "/induct+cassette/describing_a_road_transport_1.png",
+        "/induct+cassette/describing_a_road_transport_4.png",
+        "/induct+cassette/describing_a_road_transport_5.png",
+        "/induct+cassette/describing_a_road_transport_6.png",
+        "/induct+cassette/describing_a_road_transport_7.png",
+        "/induct+cassette/describing_a_road_transport_8.png",
+        "/induct+cassette/please_stop_fucking_up_wot_i_1.png",
+        "/induct+cassette/please_stop_fucking_up_wot_i_3.png"
+        "/induct+cassette/please_stop_fucking_up_wot_i_5.png",
+        "/induct+cassette/please_stop_fucking_up_wot_i_6.png",
+        "/induct+cassette/please_stop_fucking_up_wot_i_7.png"
     ]
 };
 
