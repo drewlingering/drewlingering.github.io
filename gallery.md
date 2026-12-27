@@ -236,5 +236,9 @@ This synthesis reflects a vision of modular, multi-fuel, thermochemically integr
         <img src="/assets/images/OIG1.webp" alt="Image 42 ">
         <p>Source User Generated WITH ML </p>
     </div>
+        <div class="gallery-item">
+        <img src="/assets/images/poppins_passengers.png" alt="Image 43 ">
+        <p>Source User Generated WITH ML </p>
+    </div>
     <!-- Add more images as needed -->
 </div>
