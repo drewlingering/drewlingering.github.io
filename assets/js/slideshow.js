@@ -31,7 +31,7 @@ const galleries = {
         "induct+cassette/describing_a_road_transport_7.png",
         "induct+cassette/describing_a_road_transport_8.png",
         "induct+cassette/please_stop_fucking_up_wot_i_1.png",
-        "induct+cassette/please_stop_fucking_up_wot_i_3.png"
+        "induct+cassette/please_stop_fucking_up_wot_i_3.png",
         "induct+cassette/please_stop_fucking_up_wot_i_5.png",
         "induct+cassette/please_stop_fucking_up_wot_i_6.png",
         "induct+cassette/please_stop_fucking_up_wot_i_7.png"
