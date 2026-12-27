@@ -17,6 +17,12 @@ title: "Image Gallery"
          onclick="openSlideshow('pictureBoard')">
 </div>
 
+<div class="gallery-item">
+    <img src="./assets/images/induct+cassette/describing_a_road_transport.png"
+         alt="Gallery Cover"
+         onclick="openSlideshow('pictureBoard')">
+</div>
+
 <div id="slideshowModal" style="display:none;">
     <span onclick="closeSlideshow()">&times;</span>
 
