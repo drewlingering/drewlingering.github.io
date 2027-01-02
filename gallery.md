@@ -246,7 +246,7 @@ This synthesis reflects a vision of modular, multi-fuel, thermochemically integr
     </div>
         <div class="gallery-item">
         <img src="/assets/images/spss.png" alt="Image 45 ">
-        <p>Source User Generated WITH ML (correction dyson swarm can simply be mirrors greatly improving overall economics and hence efficiency calc'n</p>
+        <p>Source User Generated WITH ML (correction dyson swarm can simply be mirrors greatly improving overall economics and hence efficiency calc, in addition the equatorial swarm in that plane can maybe be inclined 23deg off a polar one, i.e. sun synchronous too and not casting a shadow on the earth) n.b. the model is conflating in the prompt a saturn like ring that fans out radially with a dyson sphere that encapsulates since it is both at the same time really 'n</p>
     </div>
     <!-- Add more images as needed -->
 </div>
