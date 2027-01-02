@@ -244,5 +244,9 @@ This synthesis reflects a vision of modular, multi-fuel, thermochemically integr
         <img src="/assets/images/poppins2.png" alt="Image 44 ">
         <p>Source User Generated WITH ML </p>
     </div>
+        <div class="gallery-item">
+        <img src="/assets/images/spss.png" alt="Image 45 ">
+        <p>Source User Generated WITH ML (correction dyson swarm can simply be mirrors greatly improving overall economics and hence efficiency calc'n</p>
+    </div>
     <!-- Add more images as needed -->
 </div>
